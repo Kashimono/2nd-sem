@@ -13,8 +13,7 @@ struct Student {
 void inputStudent(struct Student *s) {
     printf("Enter name: ");
     fgets(s->name, sizeof(s->name), stdin);
-
-    
+  
     s->name[strcspn(s->name, "\n")] = '\0';
 
     printf("Enter age: ");
